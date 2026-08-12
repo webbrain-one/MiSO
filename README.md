@@ -1,3 +1,5 @@
+
+
 # MiSO: Optimizing brain stimulation to create neural population activity states
 
 This repository provides an outline of the implementation of MiSO (MicroStimulation Optimization) proposed in [MiSO: Optimizing brain stimulation to create neural population activity states](https://openreview.net/pdf?id=Gb0mXhn5h3). 
@@ -37,7 +39,7 @@ conda activate MiSO
 
 ## Execution
 
-To run a simulation of a closed-loop stimulation experiment using MiSO (with single electrodes and CNN predictions initialization), run this command:
+To run a simulation of a closed-loop stimulation experiment using MiSO (with single electrodes and CNN predictions initialization), run this command from the repository root directory:
 
 ```
 python py/main.py
